@@ -1,0 +1,83 @@
+/* CONTAINER */
+.container {
+  max-width: 1000px; 
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* TITOLO */
+h1 {
+  color: #e53170; 
+  margin-bottom: 20px;
+}
+
+/* BODY */
+body {
+  font-family: Arial, Helvetica, sans-serif; 
+  background-color: white;
+}
+
+/* DESCRIZIONE SQUATTRA */
+.description {
+  max-width: 700px;
+  margin: 0 auto 50px; 
+  font-size: 16px; 
+}
+
+/* GRID */
+.row {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* CARD */
+.card {
+  background-color: #0f0e17; 
+  color: white;
+  width: 300px;
+  margin: 10px;
+  float: left;
+  height: 270px;
+  align-items: center;
+}
+
+/* CLEAR FIX */
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* IMMAGINI DELLO SQUATRUNI */
+.card img {
+  width: 100px; 
+  height: 100px;
+  object-fit: cover;
+}
+
+/* INFO */
+.info {
+  text-align: left;
+  padding: 15px;
+}
+
+/* NAME */
+.info h3 {
+  font-size: 18px; 
+  margin-bottom: 6px;
+}
+
+/* ROLE */
+.info span {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* EMAIL */
+.info a {
+  color: #00aaff; 
+  text-decoration: none;
+  font-size: 14px;
+}
